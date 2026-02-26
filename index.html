@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Good Evening</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background: linear-gradient(to top, #1e1e2f, #3b3b6d);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+        font-family: 'Comic Sans MS', cursive;
+    }
+
+    /* Bông hoa */
+    .flower {
+        font-size: 150px;
+        animation: sway 3s ease-in-out infinite;
+        filter: drop-shadow(0 0 20px pink);
+    }
+
+    /* Hiệu ứng lắc lư */
+    @keyframes sway {
+        0% { transform: rotate(-5deg); }
+        50% { transform: rotate(5deg); }
+        100% { transform: rotate(-5deg); }
+    }
+
+    /* Lời chúc */
+    .text {
+        margin-top: 40px;
+        font-size: 70px;
+        color: #ffb6ff;
+        text-align: center;
+        text-shadow: 0 0 20px #ff69b4;
+        animation: glow 2s ease-in-out infinite alternate;
+    }
+
+    @keyframes glow {
+        from { text-shadow: 0 0 10px #ff69b4; }
+        to { text-shadow: 0 0 30px #ff00ff; }
+    }
+
+</style>
+</head>
+
+<body>
+
+<div class="flower">🌸</div>
+
+<div class="text">
+    Good evening my baby 💖🍊
+</div>
+
+</body>
+</html>
